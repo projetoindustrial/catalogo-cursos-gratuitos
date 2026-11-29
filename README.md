@@ -34,6 +34,7 @@ Este catálogo (a organização em blocos e trilhas, os textos e as páginas) es
 
 - [Portal Rede Federal](https://projetoindustrial.github.io/portal-rede-federal/): cursos e instituições da Rede Federal EPCT
 - [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/): trilhas, perfis CNCT e empresas
+- [Eventos industriais](https://projetoindustrial.github.io/eventos-industriais/): fontes de palestras, webinars e eventos
 - [Painel de Vagas](https://projetoindustrial.github.io/vagas/): vagas e canais de candidatura do setor
 
 Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
