@@ -28,3 +28,13 @@ Este catálogo (a organização em blocos e trilhas, os textos e as páginas) es
 **Como citar:** Catálogo de cursos gratuitos (catalogo_blocos v12, 21/09/2026), https://github.com/projetoindustrial/catalogo-cursos-gratuitos
 
 **O que a licença não cobre:** nomes, descrições e links dos cursos continuam pertencendo às instituições que os oferecem, e os dados de fontes como o Censo PNP 2023 seguem os termos de cada fonte.
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [Portal Rede Federal](https://projetoindustrial.github.io/portal-rede-federal/): cursos e instituições da Rede Federal EPCT
+- [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/): trilhas, perfis CNCT e empresas
+- [Painel de Vagas](https://projetoindustrial.github.io/vagas/): vagas e canais de candidatura do setor
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->

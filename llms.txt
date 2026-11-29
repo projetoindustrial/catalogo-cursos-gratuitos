@@ -12,3 +12,13 @@
 
 ## Aviso
 Ofertas atuais e censo PNP 2023 (histórico) são recortes diferentes; o Portal Rede Federal usa outro recorte. Confirme na página do curso.
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [Portal Rede Federal](https://projetoindustrial.github.io/portal-rede-federal/): cursos e instituições da Rede Federal EPCT
+- [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/): trilhas, perfis CNCT e empresas
+- [Painel de Vagas](https://projetoindustrial.github.io/vagas/): vagas e canais de candidatura do setor
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->
