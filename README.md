@@ -8,4 +8,6 @@ Este catálogo (a organização em blocos e trilhas, os textos e as páginas) es
 
 **O que a licença não cobre:** nomes, descrições e links dos cursos continuam pertencendo às instituições que os oferecem, e os dados de fontes como o Censo PNP 2023 seguem os termos de cada fonte.
 
+**Lista detalhada:** ver [THIRD_PARTY.md](THIRD_PARTY.md).
+
 <!-- relacionados:inicio -->
