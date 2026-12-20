@@ -1,8 +1,8 @@
 # Dados do catálogo (`cursos.csv` / `cursos.jsonl`)
 
-**Origem:** snapshot v19c (30/09/2026) do banco do catálogo. exportado em 20/12/2026 da API pública do IndústriaEDU. Substitui a versão v12 (21/09/2026).
+**Origem:** snapshot v19c (30/09/2026) do banco do catálogo, exportado em 20/12/2026 da API pública do IndústriaEDU. Substitui a versão v12 (21/09/2026).
 
-**O que o número significa:** a oferta atual são **7.888 registros** (`situacao = atual`). dos quais 4.654 são cursos com página própria. 3.219 são programas e portais de referência e 15 são alternativas de idioma. As outras 8.587 linhas (`historico_pnp_2023`) são o Censo PNP 2023 da Rede Federal. um retrato histórico com 594 cursos distintos repetidos por campus. O total de 16.475 linhas é só a soma técnica dos dois e **não deve ser citado como número de cursos disponíveis**.
+**O que o número significa:** a oferta atual são **7.888 registros** (`situacao = atual`), dos quais 4.654 são cursos com página própria, 3.219 são programas e portais de referência e 15 são alternativas de idioma. As outras 8.587 linhas (`historico_pnp_2023`) são o Censo PNP 2023 da Rede Federal, um retrato histórico com 594 cursos distintos repetidos por campus. O total de 16.475 linhas é só a soma técnica dos dois e **não deve ser citado como número de cursos disponíveis**.
 
 **Colunas (as dez primeiras são o contrato estável):** `nome`, `instituicao` (pode vir vazia), `carga_horaria` (horas, vazia se não informada), `nivel`, `url`, `trilha`, `trilha_nome`, `papel` (`modulo`, `referencia` ou `alternativa_idioma`), `situacao` (`atual` ou `historico_pnp_2023`), `bloco`. Acrescentadas nesta versão: `fonte` (portal ou instituição de origem) e `id_d1` (número do registro no snapshot; vale só para esta versão).
 
