@@ -1,0 +1,24 @@
+name: Páginas em dia com os dados
+# Confere que as páginas estáticas (hub, blocos, trilhas, index, llms.txt, sitemap) são exatamente o que o
+# gerador produz a partir de dados/. Se alguém mudar os dados sem regenerar, o check falha.
+# Para regenerar: python3 tools/gerar_paginas.py --data AAAA-MM-DD   (veja tools/LEIAME.md)
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Validar as páginas contra os dados
+        run: python3 tools/validar_paginas.py .
+      - name: Regenerar em pasta temporária e comparar
+        run: |
+          mkdir /tmp/g && cp -r . /tmp/g && rm -rf /tmp/g/.git
+          D=$(grep -m1 -oP '(?<=<lastmod>)[^<]+' sitemap.xml)
+          python3 tools/gerar_paginas.py --saida /tmp/g --data "$D"
+          diff -r -x .git -x .github . /tmp/g && echo "páginas iguais ao gerador"

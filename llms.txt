@@ -1,6 +1,6 @@
 # Catálogo de cursos gratuitos
 
-> 13.411 registros de cursos gratuitos em 6 blocos e 62 trilhas (4.824 ofertas atuais e 8.587 do censo PNP 2023, histórico). Blocos: Saúde (279 cursos); Empreendedorismo e Gestão (448 cursos); Governo e Administração Pública (1020 cursos); Educação Superior e Extensão (125 cursos); Educação Profissional e Tecnológica (9992 cursos); Treinamento Corporativo e Setorial (1547 cursos).
+> 7.888 ofertas atuais de cursos gratuitos em 6 blocos e 62 trilhas, mais 8.587 linhas do censo PNP 2023 (histórico, 594 cursos distintos). Blocos: Saúde (279 ofertas atuais); Empreendedorismo e Gestão (870 ofertas atuais); Governo e Administração Pública (1.026 ofertas atuais); Educação Superior e Extensão (1.417 ofertas atuais); Educação Profissional e Tecnológica (1.442 ofertas atuais e 8.587 do censo PNP 2023); Treinamento Corporativo e Setorial (2.854 ofertas atuais).
 
 ## Páginas
 - [Trilhas](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/trilhas/)

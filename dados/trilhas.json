@@ -1,0 +1,4480 @@
+[
+{
+"codigo": "A",
+"nome": "Operações e Manufatura Inteligente / Smart Factory",
+"situacao": "curada v1.9 + ampliação sem teto de horas",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Indústria 4.0: Internet das Coisas",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Operador e Programador de Sistemas Automatizados - Práticas Iniciais em CLP",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Automação Industrial – Introdução à Pneumática",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Indústria 4.0: Programador de Máquina CNC (Fresadora + Torno) + Prototipagem/Impressão 3D/Corte a Laser",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Mentoria SENAI / ISA (recurso genérico)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 6,
+"fase": "M6 (extra)",
+"nome": "Desenho Técnico: leitura e interpretação",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 7,
+"fase": "M7 (extra)",
+"nome": "Desenho Técnico Manual",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 8,
+"fase": "A1 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "A2 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "A3 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Aprofundamento (31–80h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "A4 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Aprofundamento (31–80h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "A5 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "A6 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 14,
+"fase": "A7 (ampliação v2.0)",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 15,
+"fase": "A8 (ampliação v2.0)",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 16,
+"fase": "A9 (ampliação v2.0)",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 17,
+"fase": "A10 (ampliação v2.0)",
+"nome": "Mestrado/Doutorado — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 18,
+"fase": "A11 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "B",
+"nome": "Dados, Analytics e Inteligência Artificial",
+"situacao": "curada v1.9 + ampliação sem teto de horas",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Inteligência Artificial Generativa",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Eixo 1 - Analisando dados e evidências (Programa: Resolução de problemas com base em dados)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Eixo 2 - Resolvendo problemas (Programa: Resolução de problemas com base em dados)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Visão Geral da IA no Azure",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Mentoria SENAI / ISA (recurso genérico, mesmo de outras 73 trilhas do Fato)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 6,
+"fase": "A1 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "A2 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "A3 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "A4 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "A5 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "A6 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "A7 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "A8 (ampliação v2.0)",
+"nome": "Programa: Gestão Estratégica de Tecnologia para Gestores de TIC",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 14,
+"fase": "A9 (ampliação v2.0)",
+"nome": "Programa: Engenharia de Dados e IA Aplicada para Gestores de TIC",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 15,
+"fase": "A10 (ampliação v2.0)",
+"nome": "Programa: Gestão e Qualidade de Ativos de Dados no Setor Público",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 16,
+"fase": "A11 (ampliação v2.0)",
+"nome": "Programa: IA para Otimização de Processos e Automação Inteligente no Serviço Público",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 17,
+"fase": "A12 (ampliação v2.0)",
+"nome": "Programa: Executivo de Dados e IA: Fundamentos e Estratégias no Setor Público",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 18,
+"fase": "A13 (ampliação v2.0)",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 19,
+"fase": "A14 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "C",
+"nome": "LGPD e Segurança da Informação",
+"situacao": "curada v1.9 + ampliação sem teto de horas",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Eixo 1 - Conhecendo a legislação de proteção de dados pessoais (Programa: Privacidade e Segurança da Informação)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Eixo 2 - Atuando na governança e na aplicação de medidas de proteção de dados pessoais (Programa: Privacidade e Segurança da Informação)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Eixo 3 - Detalhando as atribuições do encarregado pelo tratamento de dados pessoais (Programa: Privacidade e Segurança da Informação)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Eixo 4 - Criando uma estrutura básica em segurança da informação (Programa: Privacidade e Segurança da Informação)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Eixo 5 - Protegendo os ativos institucionais e o ambiente tecnológico da organização (Programa: Privacidade e Segurança da Informação)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Eixo 6 - Respondendo a um incidente de segurança (Programa: Privacidade e Segurança da Informação)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Atuação do Encarregado na LGPD + Como implementar a LGPD (bases, mecanismos e processos) + 6 microcursos Sebrae de LGPD",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Mentoria SENAI / ISA (recurso genérico)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 9,
+"fase": "A1 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "A2 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "A3 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "A4 (ampliação v2.0)",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 13,
+"fase": "A5 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "G",
+"nome": "Segurança do Trabalho, Patrimonial e Saúde Ocupacional",
+"situacao": "curada v1.9 + ampliação sem teto de horas",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Saúde e Segurança no Trabalho",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Práticas em Saúde e Segurança do Trabalho",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Ferramentas de gestão aplicadas à segurança do trabalho",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Saúde e Segurança Ambiental",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Segurança do Trabalho",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 6,
+"fase": "M6 (extra, sem carga confirmada)",
+"nome": "Ergonomia Aplicada aos Postos de Trabalho + Boas práticas de Segurança do Trabalho em Laboratórios",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Mentoria SENAI / ISA (recurso genérico)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 8,
+"fase": "A1 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "A2 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "A3 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "A4 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "A5 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "A6 (ampliação v2.0)",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 14,
+"fase": "A7 (ampliação v2.0)",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 15,
+"fase": "A8 (ampliação v2.0)",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 16,
+"fase": "A9 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "H",
+"nome": "ESG, Sustentabilidade e Políticas Climáticas",
+"situacao": "curada v1.9 + ampliação sem teto de horas",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Caminhos para a Sustentabilidade: ESG e Políticas Públicas + ASG na Gestão Pública",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Contratações Públicas Sustentáveis + Sustentabilidade na Administração Pública",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Direitos Humanos e Meio Ambiente + Resiliência Climática na Infraestrutura de Transportes",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Avaliação de Simulação Energética + Introdução à Eficiência Energética em Habitação de Interesse Social + Sustentabilidade e Urbanismo",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Legislação, Sustentabilidade e Conservação das Florestas + Sustentabilidade Ambiental, Social e Econômica",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Mentoria SENAI / ISA (recurso genérico)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 7,
+"fase": "A1 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "A2 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "A3 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "A4 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "A5 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "A6 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "A7 (ampliação v2.0)",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 14,
+"fase": "A8 (ampliação v2.0)",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 15,
+"fase": "A9 (ampliação v2.0)",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 16,
+"fase": "A10 (ampliação v2.0)",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 17,
+"fase": "A11 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "I",
+"nome": "Gestão de Projetos",
+"situacao": "curada v1.9 + ampliação sem teto de horas",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução à Gestão de Projetos",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Gestão de Projetos",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Gerenciamento de Projetos na Prática (7 módulos: iniciação, planejamento, execução, monitoramento, encerramento)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Inovando na Gestão de Projetos (PMBOK 7ª edição)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Gerenciar Projetos com o Microsoft 365",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Scrum no Contexto do Serviço Público",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Mentoria SENAI / ISA (recurso genérico)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 8,
+"fase": "A1 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "A2 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "A3 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "A4 (ampliação v2.0)",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 12,
+"fase": "A5 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "J",
+"nome": "Logística e Comércio Exterior",
+"situacao": "curada v1.9 + ampliação sem teto de horas",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Logística",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Cadeia de Suprimentos",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Logística em Serviços + Logística para comércio eletrônico",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Legislação Aplicada à Logística + Logística Internacional e Aduaneira + Regimes Aduaneiros Especiais e Logística Internacional",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Logística Reversa",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Mentoria SENAI / ISA (recurso genérico, mesmo de outras 73 trilhas do Fato)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 7,
+"fase": "A1 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "A2 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "A3 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "A4 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "A5 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "A6 (ampliação v2.0)",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 13,
+"fase": "A7 (ampliação v2.0)",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 14,
+"fase": "A8 (ampliação v2.0)",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 15,
+"fase": "A9 (ampliação v2.0)",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 16,
+"fase": "A10 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "K",
+"nome": "Liderança e Gestão de Pessoas",
+"situacao": "curada v1.9 + ampliação sem teto de horas",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Gestão de Pessoas: conceitos e processos",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Liderança e Trabalho em Equipe",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Programa Engajamento de Pessoas e Equipes (4 eixos: Conduzindo pessoas, Liderando equipes, Associando alto desempenho e bem-estar, Desenvolvendo Pessoas)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Comunicação não violenta + Inteligência Emocional",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Gestão de Conflitos e Negociação + Desenvolvendo Times de Alta Performance + Liderança e Gestão De Equipes",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Mentoria SENAI / ISA (recurso genérico)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 7,
+"fase": "A1 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "A2 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "A3 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "A4 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "A5 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "A6 (ampliação v2.0)",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "A7 (ampliação v2.0)",
+"nome": "Programa: Contratações Públicas: Gestão do Contrato.",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 14,
+"fase": "A8 (ampliação v2.0)",
+"nome": "Programa: Engajamento de Pessoas e Equipes",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 15,
+"fase": "A9 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "K2",
+"nome": "Liderança e Gestão de Pessoas — Complementar (ENAP)",
+"situacao": "curada v1.9 + ampliação sem teto de horas",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Eixo 1 - Reconhecendo e valorizando a diversidade + Eixo 2 - Criando ambientes de trabalho inclusivos (Programa: Diversidade e Inclusão)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Eixo 1 - Questionando o convencional + Eixo 2 - Concebendo soluções inovadoras + Eixo 3 - Criando o ambiente para inovação (Programa: Inovação e Mudança)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Eixo 1 - Colaborando e cooperando para metas compartilhadas + Eixo 2 - Identificando a repercussão de suas ações nos objetivos (Programa: Trabalho em Equipe)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 4,
+"fase": "M4 (extra)",
+"nome": "Mentoria SENAI / ISA (recurso genérico)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 5,
+"fase": "A1 (ampliação v2.0)",
+"nome": "Programa: Inovação e Mudança",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "A2 (ampliação v2.0)",
+"nome": "Programa: Diversidade e Inclusão",
+"tipo_modulo": "sequencial"
+}
+]
+},
+{
+"codigo": "K3",
+"nome": "Gestão para Resultados",
+"situacao": "curada v1.9 + ampliação sem teto de horas",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Eixo 1 - Tomando decisões estratégicas (Programa: Gestão para Resultados)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Eixo 2 - Orientação para resultados (Programa: Gestão para Resultados)",
+"tipo_modulo": "curado"
+},
+{
+"ordem": 3,
+"fase": "M3 (extra)",
+"nome": "Mentoria SENAI / ISA (recurso genérico)",
+"tipo_modulo": "curado"
+}
+]
+},
+{
+"codigo": "K4",
+"nome": "Liderança — Comunicação, Crises e Autoconhecimento (ENAP)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Programa: Autoconhecimento e desenvolvimento pessoal",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Programa: Gestão de Crises",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Programa: Fortalecendo Lideranças Negras no Serviço Público",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Programa: Comunicação estratégica",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Programa: IA Estratégica e Visão de Futuro para Altas Lideranças no Setor Público",
+"tipo_modulo": "sequencial"
+}
+]
+},
+{
+"codigo": "D",
+"nome": "Automação, Mecatrônica e Manutenção Industrial (formação técnica e superior)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Cursos livres/FIC/MOOC — Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 8,
+"fase": "M8 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "FUNDACIONAL",
+"nome": "Fundacional — Transformação Digital",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+}
+]
+},
+{
+"codigo": "E",
+"nome": "Tecnologias Imersivas (AR/VR/XR) e Interfaces",
+"situacao": "gap confirmado (sem curso viável)",
+"modulos": []
+},
+{
+"codigo": "F",
+"nome": "Identificação, Rastreabilidade e Produtos Inteligentes",
+"situacao": "gap confirmado (sem curso viável)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T01",
+"nome": "IST, HIV/Aids, Sífilis e Hepatites",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada (parte 1/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada (parte 2/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada (parte 3/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada (parte 4/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada (parte 5/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada (parte 6/6)",
+"tipo_modulo": "sequencial"
+}
+]
+},
+{
+"codigo": "T02",
+"nome": "Atenção Primária, SUS e Educação Permanente em Saúde",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Introdução rápida (até 10h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Fundamentos (11–30h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Fundamentos (11–30h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Sem carga horária informada (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Sem carga horária informada (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Sem carga horária informada (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 12,
+"fase": "M12",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T03",
+"nome": "Saúde Mental, Neurologia e Cuidado Prolongado",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Sem carga horária informada (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Sem carga horária informada (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Sem carga horária informada (parte 3/3)",
+"tipo_modulo": "sequencial"
+}
+]
+},
+{
+"codigo": "T04",
+"nome": "Saúde Materno-Infantil e Neonatal",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Cursos livres/FIC/MOOC — Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada",
+"tipo_modulo": "sequencial"
+}
+]
+},
+{
+"codigo": "T05",
+"nome": "Vigilância, Doenças Infecciosas e Emergências Sanitárias",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Sem carga horária informada (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Sem carga horária informada (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T07",
+"nome": "Formação em Saúde e Cuidados (técnico e superior)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Cursos livres/FIC/MOOC — Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 9,
+"fase": "M9 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T10",
+"nome": "Contratações Públicas, Licitações e Contratos",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Fundamentos (11–30h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Fundamentos (11–30h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Aprofundamento (31–80h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Aprofundamento (31–80h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 8,
+"fase": "M8 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T11",
+"nome": "Orçamento, Finanças Públicas e Transferências",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Cursos livres/FIC/MOOC — Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Programa: Gestão Municipal: Tudo o que você precisa saber para os primeiros 100 dias de mandato",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T12",
+"nome": "Gestão Pública, Planejamento e Governança",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Fundamentos (11–30h) (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Fundamentos (11–30h) (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Fundamentos (11–30h) (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Fundamentos (11–30h) (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+}
+]
+},
+{
+"codigo": "T13",
+"nome": "Transparência, Controle, Integridade e Regulação",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Fundamentos (11–30h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Fundamentos (11–30h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Fundamentos (11–30h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 9,
+"fase": "M9 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T14",
+"nome": "Governo Digital, Tecnologia e Inovação no Setor Público",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Cursos livres/FIC/MOOC — Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Programa: Gestão Estratégica de Tecnologia para Gestores de TIC",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 11,
+"fase": "M11",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 12,
+"fase": "M12 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T15",
+"nome": "Direitos Humanos, Políticas Sociais e Cidadania",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Fundamentos (11–30h) (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Fundamentos (11–30h) (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Fundamentos (11–30h) (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Fundamentos (11–30h) (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Aprofundamento (31–80h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Aprofundamento (31–80h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Cursos extensos (mais de 80h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Cursos extensos (mais de 80h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11",
+"nome": "Cursos extensos (mais de 80h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "M12",
+"nome": "Sem carga horária informada (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "M13",
+"nome": "Sem carga horária informada (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 14,
+"fase": "M14 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 16,
+"fase": "M16 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 17,
+"fase": "M17",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 18,
+"fase": "M18",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 19,
+"fase": "M19",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T16",
+"nome": "Desenvolvimento Urbano, Territorial, Defesa Civil e Infraestrutura Pública",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Fundamentos (11–30h) (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Fundamentos (11–30h) (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Fundamentos (11–30h) (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Fundamentos (11–30h) (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Cursos extensos (mais de 80h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Cursos extensos (mais de 80h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 15,
+"fase": "M15 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 16,
+"fase": "M16",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 17,
+"fase": "M17",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 18,
+"fase": "M18",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 19,
+"fase": "M19",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T17",
+"nome": "Comunicação e Documentos no Setor Público",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+}
+]
+},
+{
+"codigo": "T18",
+"nome": "Direito, Legislação e Servidor Público",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Fundamentos (11–30h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Fundamentos (11–30h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 8,
+"fase": "M8 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T19",
+"nome": "Administração Pública — Demais Temas",
+"situacao": "automática por regra — revisar",
+"modulos": []
+},
+{
+"codigo": "T20",
+"nome": "Empreendedorismo e Educação Empreendedora",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Fundamentos (11–30h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Fundamentos (11–30h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Fundamentos (11–30h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T21",
+"nome": "Marketing, Vendas e Atendimento",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Introdução rápida (até 10h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Fundamentos (11–30h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Fundamentos (11–30h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Cursos extensos (mais de 80h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Cursos extensos (mais de 80h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Cursos extensos (mais de 80h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 12,
+"fase": "M12 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 13,
+"fase": "M13",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 14,
+"fase": "M14",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 15,
+"fase": "M15",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T22",
+"nome": "Finanças do Negócio e Educação Financeira",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Introdução rápida (até 10h) (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Introdução rápida (até 10h) (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Fundamentos (11–30h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Fundamentos (11–30h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Aprofundamento (31–80h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Aprofundamento (31–80h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Sem carga horária informada (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11",
+"nome": "Sem carga horária informada (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "M12",
+"nome": "Sem carga horária informada (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "M13",
+"nome": "Sem carga horária informada (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 14,
+"fase": "M14 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 15,
+"fase": "M15",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 16,
+"fase": "M16",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T23",
+"nome": "Gestão, Estratégia e Inovação em Negócios",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Introdução rápida (até 10h) (parte 3/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Introdução rápida (até 10h) (parte 4/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Introdução rápida (até 10h) (parte 5/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Introdução rápida (até 10h) (parte 6/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Introdução rápida (até 10h) (parte 7/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Introdução rápida (até 10h) (parte 8/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Fundamentos (11–30h) (parte 1/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Fundamentos (11–30h) (parte 2/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11",
+"nome": "Fundamentos (11–30h) (parte 3/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "M12",
+"nome": "Fundamentos (11–30h) (parte 4/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "M13",
+"nome": "Fundamentos (11–30h) (parte 5/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 14,
+"fase": "M14",
+"nome": "Fundamentos (11–30h) (parte 6/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 15,
+"fase": "M15",
+"nome": "Fundamentos (11–30h) (parte 7/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 16,
+"fase": "M16",
+"nome": "Aprofundamento (31–80h) (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 17,
+"fase": "M17",
+"nome": "Aprofundamento (31–80h) (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 18,
+"fase": "M18",
+"nome": "Aprofundamento (31–80h) (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 19,
+"fase": "M19",
+"nome": "Aprofundamento (31–80h) (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 20,
+"fase": "M20",
+"nome": "Cursos extensos (mais de 80h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 21,
+"fase": "M21",
+"nome": "Cursos extensos (mais de 80h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 22,
+"fase": "M22",
+"nome": "Cursos extensos (mais de 80h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 23,
+"fase": "M23",
+"nome": "Sem carga horária informada (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 24,
+"fase": "M24",
+"nome": "Sem carga horária informada (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 25,
+"fase": "M25",
+"nome": "Sem carga horária informada (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 26,
+"fase": "M26",
+"nome": "Sem carga horária informada (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 27,
+"fase": "M27 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T24",
+"nome": "Negócios Digitais e Comércio Eletrônico",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Introdução rápida (até 10h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Fundamentos (11–30h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Fundamentos (11–30h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T30",
+"nome": "Educação, Docência e Tecnologias Educacionais — cursos livres e programas",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Introdução rápida (até 10h) (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Introdução rápida (até 10h) (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Fundamentos (11–30h) (parte 1/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Fundamentos (11–30h) (parte 2/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Fundamentos (11–30h) (parte 3/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Fundamentos (11–30h) (parte 4/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Fundamentos (11–30h) (parte 5/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Fundamentos (11–30h) (parte 6/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11",
+"nome": "Fundamentos (11–30h) (parte 7/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "M12",
+"nome": "Fundamentos (11–30h) (parte 8/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "M13",
+"nome": "Aprofundamento (31–80h) (parte 1/11)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 14,
+"fase": "M14",
+"nome": "Aprofundamento (31–80h) (parte 2/11)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 15,
+"fase": "M15",
+"nome": "Aprofundamento (31–80h) (parte 3/11)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 16,
+"fase": "M16",
+"nome": "Aprofundamento (31–80h) (parte 4/11)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 17,
+"fase": "M17",
+"nome": "Aprofundamento (31–80h) (parte 5/11)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 18,
+"fase": "M18",
+"nome": "Aprofundamento (31–80h) (parte 6/11)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 19,
+"fase": "M19",
+"nome": "Aprofundamento (31–80h) (parte 7/11)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 20,
+"fase": "M20",
+"nome": "Aprofundamento (31–80h) (parte 8/11)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 21,
+"fase": "M21",
+"nome": "Aprofundamento (31–80h) (parte 9/11)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 22,
+"fase": "M22",
+"nome": "Aprofundamento (31–80h) (parte 10/11)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 23,
+"fase": "M23",
+"nome": "Aprofundamento (31–80h) (parte 11/11)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 24,
+"fase": "M24",
+"nome": "Cursos extensos (mais de 80h) (parte 1/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 25,
+"fase": "M25",
+"nome": "Cursos extensos (mais de 80h) (parte 2/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 26,
+"fase": "M26",
+"nome": "Cursos extensos (mais de 80h) (parte 3/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 27,
+"fase": "M27",
+"nome": "Cursos extensos (mais de 80h) (parte 4/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 28,
+"fase": "M28",
+"nome": "Cursos extensos (mais de 80h) (parte 5/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 29,
+"fase": "M29",
+"nome": "Cursos extensos (mais de 80h) (parte 6/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 30,
+"fase": "M30",
+"nome": "Cursos extensos (mais de 80h) (parte 7/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 31,
+"fase": "M31",
+"nome": "Sem carga horária informada (parte 1/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 32,
+"fase": "M32",
+"nome": "Sem carga horária informada (parte 2/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 33,
+"fase": "M33",
+"nome": "Sem carga horária informada (parte 3/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 34,
+"fase": "M34",
+"nome": "Sem carga horária informada (parte 4/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 35,
+"fase": "M35",
+"nome": "Sem carga horária informada (parte 5/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 36,
+"fase": "M36",
+"nome": "Sem carga horária informada (parte 6/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 37,
+"fase": "M37",
+"nome": "Sem carga horária informada (parte 7/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 38,
+"fase": "M38",
+"nome": "Sem carga horária informada (parte 8/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 39,
+"fase": "M39",
+"nome": "Sem carga horária informada (parte 9/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 40,
+"fase": "M40 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T30F",
+"nome": "Educação, Docência e Tecnologias Educacionais — formação formal (técnico a pós)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Mestrado/Doutorado — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Educação básica — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T31",
+"nome": "Línguas e Linguagens — cursos livres e programas",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Introdução rápida (até 10h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Fundamentos (11–30h) (parte 1/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Fundamentos (11–30h) (parte 2/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Fundamentos (11–30h) (parte 3/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Fundamentos (11–30h) (parte 4/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Fundamentos (11–30h) (parte 5/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Fundamentos (11–30h) (parte 6/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Aprofundamento (31–80h) (parte 1/10)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11",
+"nome": "Aprofundamento (31–80h) (parte 2/10)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "M12",
+"nome": "Aprofundamento (31–80h) (parte 3/10)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "M13",
+"nome": "Aprofundamento (31–80h) (parte 4/10)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 14,
+"fase": "M14",
+"nome": "Aprofundamento (31–80h) (parte 5/10)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 15,
+"fase": "M15",
+"nome": "Aprofundamento (31–80h) (parte 6/10)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 16,
+"fase": "M16",
+"nome": "Aprofundamento (31–80h) (parte 7/10)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 17,
+"fase": "M17",
+"nome": "Aprofundamento (31–80h) (parte 8/10)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 18,
+"fase": "M18",
+"nome": "Aprofundamento (31–80h) (parte 9/10)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 19,
+"fase": "M19",
+"nome": "Aprofundamento (31–80h) (parte 10/10)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 20,
+"fase": "M20",
+"nome": "Cursos extensos (mais de 80h) (parte 1/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 21,
+"fase": "M21",
+"nome": "Cursos extensos (mais de 80h) (parte 2/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 22,
+"fase": "M22",
+"nome": "Cursos extensos (mais de 80h) (parte 3/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 23,
+"fase": "M23",
+"nome": "Cursos extensos (mais de 80h) (parte 4/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 24,
+"fase": "M24",
+"nome": "Cursos extensos (mais de 80h) (parte 5/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 25,
+"fase": "M25",
+"nome": "Cursos extensos (mais de 80h) (parte 6/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 26,
+"fase": "M26",
+"nome": "Cursos extensos (mais de 80h) (parte 7/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 27,
+"fase": "M27",
+"nome": "Cursos extensos (mais de 80h) (parte 8/8)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 28,
+"fase": "M28",
+"nome": "Sem carga horária informada (parte 1/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 29,
+"fase": "M29",
+"nome": "Sem carga horária informada (parte 2/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 30,
+"fase": "M30",
+"nome": "Sem carga horária informada (parte 3/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 31,
+"fase": "M31",
+"nome": "Sem carga horária informada (parte 4/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 32,
+"fase": "M32",
+"nome": "Sem carga horária informada (parte 5/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 33,
+"fase": "M33",
+"nome": "Sem carga horária informada (parte 6/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 34,
+"fase": "M34",
+"nome": "Sem carga horária informada (parte 7/7)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 35,
+"fase": "M35 (programa v2.7)",
+"nome": "Programa: Getting started with Chinese",
+"tipo_modulo": "programa"
+},
+{
+"ordem": 36,
+"fase": "M36 (programa v2.7)",
+"nome": "Programa: Getting started with French",
+"tipo_modulo": "programa"
+},
+{
+"ordem": 37,
+"fase": "M37 (programa v2.7)",
+"nome": "Programa: Getting started with German",
+"tipo_modulo": "programa"
+},
+{
+"ordem": 38,
+"fase": "M38 (programa v2.7)",
+"nome": "Programa: Getting started with Italian",
+"tipo_modulo": "programa"
+},
+{
+"ordem": 39,
+"fase": "M39 (programa v2.7)",
+"nome": "Programa: Getting started with Spanish",
+"tipo_modulo": "programa"
+},
+{
+"ordem": 40,
+"fase": "M40 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T31F",
+"nome": "Línguas e Linguagens — formação formal (técnico a pós)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T32",
+"nome": "Matemática e Ciências da Natureza — cursos livres e programas",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Introdução rápida (até 10h) (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Introdução rápida (até 10h) (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Fundamentos (11–30h) (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Fundamentos (11–30h) (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Fundamentos (11–30h) (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Fundamentos (11–30h) (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Aprofundamento (31–80h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11",
+"nome": "Sem carga horária informada (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "M12",
+"nome": "Sem carga horária informada (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "M13 (programa v2.7)",
+"nome": "Programa: Mathemateg bob dydd",
+"tipo_modulo": "programa"
+},
+{
+"ordem": 14,
+"fase": "M14 (programa v2.7)",
+"nome": "Programa: Succeed with maths",
+"tipo_modulo": "programa"
+},
+{
+"ordem": 15,
+"fase": "M15 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T32F",
+"nome": "Matemática e Ciências da Natureza — formação formal (técnico a pós)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T33",
+"nome": "Informática, Programação e Redes — cursos livres e programas",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Introdução rápida (até 10h) (parte 3/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Introdução rápida (até 10h) (parte 4/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Introdução rápida (até 10h) (parte 5/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Introdução rápida (até 10h) (parte 6/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Fundamentos (11–30h) (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Fundamentos (11–30h) (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Fundamentos (11–30h) (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Fundamentos (11–30h) (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11",
+"nome": "Aprofundamento (31–80h) (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "M12",
+"nome": "Aprofundamento (31–80h) (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "M13",
+"nome": "Aprofundamento (31–80h) (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 14,
+"fase": "M14",
+"nome": "Aprofundamento (31–80h) (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 15,
+"fase": "M15",
+"nome": "Cursos extensos (mais de 80h) (parte 1/5)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 16,
+"fase": "M16",
+"nome": "Cursos extensos (mais de 80h) (parte 2/5)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 17,
+"fase": "M17",
+"nome": "Cursos extensos (mais de 80h) (parte 3/5)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 18,
+"fase": "M18",
+"nome": "Cursos extensos (mais de 80h) (parte 4/5)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 19,
+"fase": "M19",
+"nome": "Cursos extensos (mais de 80h) (parte 5/5)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 20,
+"fase": "M20",
+"nome": "Sem carga horária informada (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 21,
+"fase": "M21",
+"nome": "Sem carga horária informada (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 22,
+"fase": "M22",
+"nome": "Sem carga horária informada (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 23,
+"fase": "M23",
+"nome": "Sem carga horária informada (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 24,
+"fase": "M24 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T33F",
+"nome": "Informática, Programação e Redes — formação formal (técnico a pós)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T34",
+"nome": "Administração, Contabilidade e Serviços — cursos livres e programas",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Cursos livres/FIC/MOOC — Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Cursos livres/FIC/MOOC — Fundamentos (11–30h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Cursos livres/FIC/MOOC — Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h) (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h) (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h) (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Cursos livres/FIC/MOOC — Cursos extensos (mais de 80h) (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Cursos livres/FIC/MOOC — Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Programa: Mentalidade Digital",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T34F",
+"nome": "Administração, Contabilidade e Serviços — formação formal (técnico a pós)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Mestrado/Doutorado — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T35",
+"nome": "Agropecuária, Agroindústria e Alimentos — cursos livres e programas",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Fundamentos (11–30h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Fundamentos (11–30h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Fundamentos (11–30h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Aprofundamento (31–80h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Aprofundamento (31–80h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Aprofundamento (31–80h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Cursos extensos (mais de 80h) (parte 1/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Cursos extensos (mais de 80h) (parte 2/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Cursos extensos (mais de 80h) (parte 3/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11",
+"nome": "Cursos extensos (mais de 80h) (parte 4/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "M12",
+"nome": "Cursos extensos (mais de 80h) (parte 5/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "M13",
+"nome": "Cursos extensos (mais de 80h) (parte 6/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 14,
+"fase": "M14",
+"nome": "Sem carga horária informada (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 15,
+"fase": "M15",
+"nome": "Sem carga horária informada (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 16,
+"fase": "M16 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T35F",
+"nome": "Agropecuária, Agroindústria e Alimentos — formação formal (técnico a pós)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Mestrado/Doutorado — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T36",
+"nome": "Construção Civil e Infraestrutura — cursos livres e programas",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Cursos extensos (mais de 80h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Cursos extensos (mais de 80h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T36F",
+"nome": "Construção Civil e Infraestrutura — formação formal (técnico a pós)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Mestrado/Doutorado — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T37",
+"nome": "Eletricidade, Eletrônica, Energia e Telecomunicações — cursos livres e programas",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Cursos extensos (mais de 80h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Cursos extensos (mais de 80h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T37F",
+"nome": "Eletricidade, Eletrônica, Energia e Telecomunicações — formação formal (técnico a pós)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T38",
+"nome": "Química, Petróleo, Mineração e Materiais — cursos livres e programas",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Cursos extensos (mais de 80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T38F",
+"nome": "Química, Petróleo, Mineração e Materiais — formação formal (técnico a pós)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T39",
+"nome": "Turismo, Hospitalidade, Gastronomia e Eventos — cursos livres e programas",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Fundamentos (11–30h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Fundamentos (11–30h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Cursos extensos (mais de 80h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Cursos extensos (mais de 80h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T39F",
+"nome": "Turismo, Hospitalidade, Gastronomia e Eventos — formação formal (técnico a pós)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Mestrado/Doutorado — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T40",
+"nome": "Artes, Design, Comunicação e Cultura — cursos livres e programas",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Introdução rápida (até 10h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Fundamentos (11–30h) (parte 1/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Fundamentos (11–30h) (parte 2/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Fundamentos (11–30h) (parte 3/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Fundamentos (11–30h) (parte 4/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Fundamentos (11–30h) (parte 5/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Fundamentos (11–30h) (parte 6/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Aprofundamento (31–80h) (parte 1/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11",
+"nome": "Aprofundamento (31–80h) (parte 2/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "M12",
+"nome": "Aprofundamento (31–80h) (parte 3/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "M13",
+"nome": "Aprofundamento (31–80h) (parte 4/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 14,
+"fase": "M14",
+"nome": "Aprofundamento (31–80h) (parte 5/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 15,
+"fase": "M15",
+"nome": "Aprofundamento (31–80h) (parte 6/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 16,
+"fase": "M16",
+"nome": "Aprofundamento (31–80h) (parte 7/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 17,
+"fase": "M17",
+"nome": "Aprofundamento (31–80h) (parte 8/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 18,
+"fase": "M18",
+"nome": "Aprofundamento (31–80h) (parte 9/9)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 19,
+"fase": "M19",
+"nome": "Cursos extensos (mais de 80h) (parte 1/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 20,
+"fase": "M20",
+"nome": "Cursos extensos (mais de 80h) (parte 2/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 21,
+"fase": "M21",
+"nome": "Cursos extensos (mais de 80h) (parte 3/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 22,
+"fase": "M22",
+"nome": "Cursos extensos (mais de 80h) (parte 4/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 23,
+"fase": "M23",
+"nome": "Cursos extensos (mais de 80h) (parte 5/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 24,
+"fase": "M24",
+"nome": "Cursos extensos (mais de 80h) (parte 6/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 25,
+"fase": "M25",
+"nome": "Sem carga horária informada (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 26,
+"fase": "M26",
+"nome": "Sem carga horária informada (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 27,
+"fase": "M27 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T40F",
+"nome": "Artes, Design, Comunicação e Cultura — formação formal (técnico a pós)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Mestrado/Doutorado — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T41",
+"nome": "Meio Ambiente, Recursos Hídricos e Saneamento — cursos livres e programas",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Fundamentos (11–30h) (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Fundamentos (11–30h) (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Fundamentos (11–30h) (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Fundamentos (11–30h) (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Aprofundamento (31–80h) (parte 1/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Aprofundamento (31–80h) (parte 2/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Aprofundamento (31–80h) (parte 3/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Aprofundamento (31–80h) (parte 4/4)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11",
+"nome": "Cursos extensos (mais de 80h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "M12",
+"nome": "Cursos extensos (mais de 80h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "M13",
+"nome": "Cursos extensos (mais de 80h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 14,
+"fase": "M14",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 15,
+"fase": "M15 (programa v2.7)",
+"nome": "Programa: Agenda 2030, os ODS e Nós",
+"tipo_modulo": "programa"
+},
+{
+"ordem": 16,
+"fase": "M16 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T41F",
+"nome": "Meio Ambiente, Recursos Hídricos e Saneamento — formação formal (técnico a pós)",
+"situacao": "automática por regra — revisar",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Pós-graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Mestrado/Doutorado — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T42",
+"nome": "Humanidades, Pesquisa e Temas Gerais",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h) (parte 1/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Introdução rápida (até 10h) (parte 2/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Introdução rápida (até 10h) (parte 3/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Introdução rápida (até 10h) (parte 4/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Introdução rápida (até 10h) (parte 5/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Introdução rápida (até 10h) (parte 6/6)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7",
+"nome": "Fundamentos (11–30h) (parte 1/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 8,
+"fase": "M8",
+"nome": "Fundamentos (11–30h) (parte 2/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Fundamentos (11–30h) (parte 3/3)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Aprofundamento (31–80h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 11,
+"fase": "M11",
+"nome": "Aprofundamento (31–80h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 12,
+"fase": "M12",
+"nome": "Cursos extensos (mais de 80h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 13,
+"fase": "M13",
+"nome": "Cursos extensos (mais de 80h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 14,
+"fase": "M14",
+"nome": "Sem carga horária informada (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 15,
+"fase": "M15",
+"nome": "Sem carga horária informada (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 16,
+"fase": "M16 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 17,
+"fase": "M17",
+"nome": "Graduação — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 18,
+"fase": "M18",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 19,
+"fase": "M19",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T43",
+"nome": "Esporte e Educação Física",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+},
+{
+"codigo": "T44",
+"nome": "Moda, Beleza, Automotiva e Indústria Leve",
+"situacao": "automática por regra — revisar (v14: PEND13 incorporada)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1",
+"nome": "Introdução rápida (até 10h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 2,
+"fase": "M2",
+"nome": "Fundamentos (11–30h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 3,
+"fase": "M3",
+"nome": "Aprofundamento (31–80h)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 4,
+"fase": "M4",
+"nome": "Cursos extensos (mais de 80h) (parte 1/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 5,
+"fase": "M5",
+"nome": "Cursos extensos (mais de 80h) (parte 2/2)",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 6,
+"fase": "M6",
+"nome": "Sem carga horária informada",
+"tipo_modulo": "sequencial"
+},
+{
+"ordem": 7,
+"fase": "M7 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 8,
+"fase": "M8 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+},
+{
+"ordem": 9,
+"fase": "M9",
+"nome": "Técnico — alternativas de formação",
+"tipo_modulo": "alternativas"
+},
+{
+"ordem": 10,
+"fase": "M10",
+"nome": "Tecnólogo — alternativas de formação",
+"tipo_modulo": "alternativas"
+}
+]
+},
+{
+"codigo": "T90",
+"nome": "Programas e Referências Corporativas e Setoriais (sem curso específico)",
+"situacao": "referências (não é trilha de estudo)",
+"modulos": [
+{
+"ordem": 1,
+"fase": "M1 (extra, referências)",
+"nome": "Referências e programas de portais (sem carga horária definida)",
+"tipo_modulo": "referencias"
+}
+]
+}
+]
