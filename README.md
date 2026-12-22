@@ -1,6 +1,6 @@
 # catalogo-cursos-gratuitos
 
-Catálogo de cursos gratuitos: **7.888 ofertas atuais** em 6 blocos e 62 trilhas, mais 8.587 linhas do censo PNP 2023 (histórico, tratado à parte). Os dados estão em [`dados/`](dados/LEIAME-dados.md) e as páginas são geradas deles por [`tools/gerar_paginas.py`](tools/LEIAME.md).
+Catálogo de cursos gratuitos: **7.888 ofertas atuais** (catálogo de 30/09/2026; links conferidos em 22/12/2026) em 6 blocos e 62 trilhas, mais 8.587 linhas do censo PNP 2023 (histórico, tratado à parte). Os dados estão em [`dados/`](dados/LEIAME-dados.md) e as páginas são geradas deles por [`tools/gerar_paginas.py`](tools/LEIAME.md).
 
 ## Licença
 

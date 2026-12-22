@@ -210,7 +210,7 @@ function trilhas(){
 function item(c){var li=el('li'),a=el('a',null,c[1]);if(c[5]){a.href=c[5];a.target='_blank';a.rel='noopener';}li.appendChild(a);
  if(c[8]==='referencia')li.appendChild(el('span','ds-badge ds-badge--info','referência'));
  if(c[8]==='alternativa_idioma')li.appendChild(el('span','ds-badge ds-badge--info','versão em outro idioma'));
- if(c[9]==='historico_pnp_2023')li.appendChild(el('span','ds-badge','censo PNP 2023'));
+ if(c[9]==='historico_pnp_2023')li.appendChild(el('span','ds-badge','censo PNP 2023'));if(c[10])li.appendChild(el('span','ds-badge',c[10]===1?'link com problema em 22/12/2026':'link leva à página inicial (22/12/2026)'));
  var m=[];if(c[2])m.push(c[2]);m.push(c[4]);if(c[3])m.push(Math.round(c[3])+' h');if(F.tr===''&&TR[c[6]])m.push('trilha '+c[6]);
  li.appendChild(el('div','meta',m.join(' · ')));return li;}
 function vazio(out,reset){var d=el('div','ds-empty'),t=el('h3','ds-empty__title','Nenhum curso encontrado'),p=el('p','ds-empty__text','Nenhum curso bate com os filtros atuais. Remova um filtro ou busque por outro termo.'),b=el('button','ds-empty__action','Limpar filtros');b.type='button';b.onclick=reset;d.appendChild(t);d.appendChild(p);d.appendChild(b);out.appendChild(d);}

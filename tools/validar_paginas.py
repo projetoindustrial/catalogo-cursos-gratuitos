@@ -30,6 +30,11 @@ for velho in ('13.411', '13411', '4.824'):
     for f in glob.glob(R + '*.html') + glob.glob(R + 'trilhas/*.html') + [R + 'llms.txt']:
         t = re.sub(r'<script id="data".*?</script>', '', open(f, encoding='utf-8').read(), flags=re.S)
         if velho in t: err(f'{os.path.basename(f)} ainda contém {velho}')
+# 3b) links marcados: cada registro marcado aparece uma vez nas trilhas e no hub
+marcados = sum(1 for r in rows if r.get('url_status') in ('quebrado', 'redireciona_inicio'))
+nas_trilhas = sum(len(re.findall(r'link com problema em|link leva à página inicial', open(f, encoding='utf-8').read())) for f in glob.glob(R + 'trilhas/*.html'))
+if nas_trilhas != marcados: err(f'marcas nas trilhas {nas_trilhas} != {marcados}')
+if sum(1 for c in hub['cursos'] if len(c) > 9) != marcados: err('marcas no hub divergem dos dados')
 # 4) sitemap só aponta para arquivos existentes e cobre todas as páginas
 urls = re.findall(r'<loc>https://projetoindustrial.github.io/catalogo-cursos-gratuitos/(.*?)</loc>', open(R + 'sitemap.xml', encoding='utf-8').read())
 for u in urls:

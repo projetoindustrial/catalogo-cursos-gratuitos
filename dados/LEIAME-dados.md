@@ -11,3 +11,20 @@
 **Ficam de fora:** cursos pagos ou restritos a servidores/colaboradores, e 29 cursos da UEMA sem endereço publicado, até haver URL.
 
 **Páginas:** as páginas estáticas deste repositório são geradas destes dados por `tools/gerar_paginas.py` (ver `tools/LEIAME.md`).
+
+## Verificação de links (22/12/2026)
+
+Colunas `url_status` e `verificado_em`, só nas linhas `atual` (o censo PNP fica vazio).
+
+| `url_status` | registros | significado |
+|---|---|---|
+| `respondeu` | 5.911 | o endereço respondeu (não garante que o curso esteja aberto ou gratuito) |
+| `nao_verificavel` | 1.269 | o site bloqueia verificação automática |
+| `inconclusivo` | 356 | sem resposta ou resultados divergentes; não tratar como quebrado |
+| `quebrado` | 191 | página inexistente, confirmada também no navegador; marcada nas páginas |
+| `redireciona_inicio` | 79 | leva à página inicial do site; marcada nas páginas |
+| `sem_url` | 59 | registro sem endereço |
+| `endereco_invalido` | 23 | o campo não é um endereço web |
+
+Nada foi removido. A verificação não confirma inscrição aberta nem gratuidade. Numa amostra de 300 cursos, o nome apareceu na página em 94% dos casos fora da Rede Federal e em 32% na Rede Federal, cujos links são em geral páginas de listagem.
+
