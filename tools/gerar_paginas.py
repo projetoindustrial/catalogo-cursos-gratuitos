@@ -24,14 +24,28 @@ BLOCOS = [
 ]
 TIPO = {"sequencial": "soma de cursos", "alternativas": "alternativas de formação", "curado": "módulo curado", "referencias": "referências"}
 POR_PAGINA = 400
+DATA_CATALOGO = "30/09/2026"   # data do banco de origem (v19c); atualizar junto com os dados
+MARCAS = {"quebrado": 1, "redireciona_inicio": 2}   # url_status que aparece marcado nas páginas
 NAV = '<header><nav class="mig" aria-label="Navegação"><a href="../">Catálogo</a><a href="../hub.html">Busca interativa</a><a href="../trilhas/">Trilhas</a><a href="../dados/cursos.csv">CSV</a><a href="https://projetoindustrial.github.io/">Projeto Industrial</a></nav></header>'
 AVISO = '<p class="aviso mut">Registros de ofertas atuais e do censo de oferta PNP 2023 (histórico, marcado como &quot;censo PNP 2023&quot;). Confirme vagas, datas e gratuidade na página do curso. Os números deste catálogo e do Portal Rede Federal são recortes diferentes.</p>'
 # trechos de JavaScript dos modelos trocados na redação nova (oferta atual em destaque)
+# o marcador de link (índice 10 no bloco, 9 no hub) só existe em linhas marcadas
+JS_MARCA_BLOCO = "if(c[9]==='historico_pnp_2023')li.appendChild(el('span','ds-badge','censo PNP 2023'));"
+JS_MARCA_HUB = "if(c.q==='historico_pnp_2023')li.appendChild(el('span','ds-badge','censo PNP 2023'));"
 JS_BLOCO = [("document.getElementById('tot').textContent='· '+C.length.toLocaleString('pt-BR')+' cursos em '+D.trilhas.length+' trilhas';",
              "var A=C.filter(function(r){return r[9]==='atual';}).length,H=C.length-A;document.getElementById('tot').textContent='· '+A.toLocaleString('pt-BR')+' ofertas atuais'+(H?' e '+H.toLocaleString('pt-BR')+' do censo PNP 2023 (histórico)':'')+' em '+D.trilhas.length+' trilhas';")]
 JS_HUB = [("fmt(b.n_cursos)+' cursos · '+b.n_trilhas+' trilhas'", "fmt(b.n_atuais)+' ofertas atuais · '+b.n_trilhas+' trilhas'"),
           ("d.appendChild(el('p',null,b.desc));", "d.appendChild(el('p',null,b.desc));if(b.n_hist)d.appendChild(el('p','sub','Inclui também '+fmt(b.n_hist)+' linhas do censo PNP 2023 (histórico), contadas à parte.'));"),
           ("fmt(ids.length)+' cursos encontrados'", "fmt(ids.length)+' resultados'")]
+
+
+def data_verificacao(cursos):
+    d = max((c.get("verificado_em") or "" for c in cursos), default="")
+    return "/".join(reversed(d.split("-"))) if d else ""
+
+
+def texto_marca(m, quando):
+    return f"link com problema em {quando}" if m == 1 else f"link leva à página inicial ({quando})"
 
 
 def fmt(n):
@@ -83,7 +97,7 @@ def descricao(cursos, trilhas, legado):
         x = f"{n} ({fmt(por[i][0])} ofertas atuais"
         x += f" e {fmt(por[i][1])} do censo PNP 2023)" if por[i][1] else ")"
         partes.append(x)
-    return (f"{fmt(a)} ofertas atuais de cursos gratuitos em {len(BLOCOS)} blocos e {nt} trilhas, mais {fmt(hi)} linhas do "
+    return (f"{fmt(a)} ofertas atuais (catálogo de {DATA_CATALOGO}) de cursos gratuitos em {len(BLOCOS)} blocos e {nt} trilhas, mais {fmt(hi)} linhas do "
             f"censo PNP 2023 (histórico, {fmt(pnp)} cursos distintos). Blocos: " + "; ".join(partes) + ".")
 
 
@@ -105,8 +119,10 @@ def modelo(nome):
 
 
 def pagina_bloco(bid, nome, slug, desc, cursos, trilhas, legado):
+    quando = data_verificacao(cursos)
     rows = [c for c in cursos if c["bid"] == bid]
-    cur = [[c["id_d1"], c["nome"], c["instituicao"] or "", c["carga_horaria"], c["nivel"], c["url"] or "", c["trilha"], c["modulo"], c["papel"], c["situacao"]] for c in rows]
+    cur = [[c["id_d1"], c["nome"], c["instituicao"] or "", c["carga_horaria"], c["nivel"], c["url"] or "", c["trilha"], c["modulo"], c["papel"], c["situacao"]]
+           + ([MARCAS[c.get("url_status")]] if not legado and c.get("url_status") in MARCAS else []) for c in rows]
     por_trilha = {}
     for r in cur:
         por_trilha.setdefault(r[6], set()).add(r[7])
@@ -122,6 +138,9 @@ def pagina_bloco(bid, nome, slug, desc, cursos, trilhas, legado):
             ms.append([o, m["fase"], m["nome"], TIPO.get(m["tipo_modulo"], m["tipo_modulo"])])
         lista.append(dict(cod=cod, nome=trilhas[cod]["nome"], situacao=trilhas[cod]["situacao"], mods=ms))
     t = modelo("bloco.tpl")
+    if not legado and quando:
+        assert JS_MARCA_BLOCO in t, "trecho de JS do modelo de bloco mudou"
+        t = t.replace(JS_MARCA_BLOCO, JS_MARCA_BLOCO + f"if(c[10])li.appendChild(el('span','ds-badge',c[10]===1?'{texto_marca(1, quando)}':'{texto_marca(2, quando)}'));")
     if not legado:
         for old, new in JS_BLOCO:
             assert old in t, "trecho de JS do modelo de bloco mudou"
@@ -147,16 +166,21 @@ def gerar(dados, saida, data, legado):
         if not legado:
             hub_blocos[-1].update(n_atuais=na, n_hist=len(cur) - na)
         for r in cur:
-            hub_cursos.append([r[1], r[2], r[3], r[4], r[5], r[6], r[8], r[9], bid])
+            hub_cursos.append([r[1], r[2], r[3], r[4], r[5], r[6], r[8], r[9], bid] + r[10:])
             hub_trilhas.add(r[6])
     ht = [dict(cod=c, nome=trilhas[c]["nome"]) for c in sorted(hub_trilhas)]
     hub = modelo("hub.tpl")
+    quando = data_verificacao(cursos)
+    if not legado and quando:
+        assert JS_MARCA_HUB in hub and "b:String(r[8])," in hub, "trecho de JS do modelo do hub mudou"
+        hub = hub.replace("b:String(r[8]),", "b:String(r[8]),f:r[9],")
+        hub = hub.replace(JS_MARCA_HUB, JS_MARCA_HUB + f"if(c.f)li.appendChild(el('span','ds-badge',c.f===1?'{texto_marca(1, quando)}':'{texto_marca(2, quando)}'));")
     if not legado:
         for old, new in JS_HUB:
             assert old in hub, "trecho de JS do modelo do hub mudou"
             hub = hub.replace(old, new)
     sub_leg = f"{fmt(len(cursos))} registros em {len(BLOCOS)} blocos e {nt} trilhas: {fmt(a)} ofertas atuais e {fmt(hi)} do censo de oferta PNP 2023 (histórico, Rede Federal). Sem teto de horas."
-    sub_new = f"{fmt(a)} ofertas atuais em {len(BLOCOS)} blocos e {nt} trilhas, mais {fmt(hi)} linhas do censo de oferta PNP 2023 (histórico, Rede Federal; {fmt(pnp)} cursos distintos). Sem teto de horas."
+    sub_new = f"{fmt(a)} ofertas atuais segundo o catálogo de {DATA_CATALOGO}, em {len(BLOCOS)} blocos e {nt} trilhas, mais {fmt(hi)} linhas do censo de oferta PNP 2023 (histórico, Rede Federal; {fmt(pnp)} cursos distintos). Sem teto de horas."
     hub = (hub.replace("@@META@@", h(meta300(desc, legado))).replace("@@JSONLD@@", json.dumps(desc, ensure_ascii=False)[1:-1])
               .replace("@@SUB@@", sub_leg if legado else sub_new)
               .replace("@@DATA@@", json_embutido(dict(blocos=hub_blocos, trilhas=ht, cursos=hub_cursos))))
@@ -199,6 +223,8 @@ def gerar(dados, saida, data, legado):
                     meta.append("versão em outro idioma")
                 if r["situacao"] == "historico_pnp_2023":
                     meta.append("censo PNP 2023")
+                if not legado and r.get("url_status") in MARCAS:
+                    meta.append(texto_marca(MARCAS[r["url_status"]], quando))
                 arts += f'<article><h3>{tit}</h3><p class="mut">{" · ".join(meta)}</p></article>'
             pagina_txt = (pag % (i + 1)) if pag else ""
             desc_t = f"{n} cursos gratuitos da trilha {h(trilhas[cod]['nome'])}, com instituição, nível e carga horária." if legado else f"{fmt(ta)} ofertas atuais de cursos gratuitos da trilha {h(trilhas[cod]['nome'])}, com instituição, nível e carga horária."
@@ -215,7 +241,7 @@ def gerar(dados, saida, data, legado):
         desc_i = f"{len(indice)} trilhas com {sum(c['n'] for c in manifest.values()) - sum(1 for c in cursos if c['papel'] == 'alternativa_idioma')} cursos."
     else:
         li = "".join(f'<li><a href="{fn}">{h(t)}</a> — {fmt(ta)} ofertas atuais' + (f" · {fmt(n - ta)} do censo PNP 2023 (histórico)" if n - ta else "") + "</li>" for fn, t, n, ta in indice)
-        corpo = f"<h1>Trilhas</h1><p>{fmt(a)} ofertas atuais e {fmt(hi)} linhas do censo PNP 2023 (histórico) em {len(indice)} trilhas.</p><ul>{li}</ul>"
+        corpo = f"<h1>Trilhas</h1><p>{fmt(a)} ofertas atuais (catálogo de {DATA_CATALOGO}) e {fmt(hi)} linhas do censo PNP 2023 (histórico) em {len(indice)} trilhas.</p><ul>{li}</ul>"
         desc_i = f"{len(indice)} trilhas com {fmt(a)} ofertas atuais de cursos gratuitos."
     saidas["trilhas/index.html"] = (
         '<!DOCTYPE html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n'
@@ -228,7 +254,7 @@ def gerar(dados, saida, data, legado):
         strong = f"<strong>{nt} trilhas · {fmt(len(cursos))} cursos em {len(BLOCOS)} blocos.</strong> Uma trilha pode ter cursos em mais de um bloco; por isso, somando as trilhas de cada bloco, o total é {soma_trilhas}."
         lis = "".join(f'<li><a href="{s}.html">{m["nome"]}</a><div class="meta">{fmt(m["n"])} cursos · {m["nt"]} trilhas</div></li>' for s, m in manifest.items())
     else:
-        strong = f"<strong>{fmt(a)} ofertas atuais · {nt} trilhas · {len(BLOCOS)} blocos.</strong> O censo PNP 2023 (histórico) soma outras {fmt(hi)} linhas, contadas à parte. Uma trilha pode ter cursos em mais de um bloco; por isso, somando as trilhas de cada bloco, o total é {soma_trilhas}."
+        strong = f"<strong>{fmt(a)} ofertas atuais (catálogo de {DATA_CATALOGO}) · {nt} trilhas · {len(BLOCOS)} blocos.</strong> O censo PNP 2023 (histórico) soma outras {fmt(hi)} linhas, contadas à parte. Uma trilha pode ter cursos em mais de um bloco; por isso, somando as trilhas de cada bloco, o total é {soma_trilhas}."
         lis = "".join(f'<li><a href="{s}.html">{m["nome"]}</a><div class="meta">{fmt(m["na"])} ofertas atuais' + (f' · {fmt(m["nh"])} do censo PNP 2023 (histórico)' if m["nh"] else "") + f' · {m["nt"]} trilhas</div></li>' for s, m in manifest.items())
     idx = (idx.replace("@@META@@", h(meta300(desc, legado))).replace("@@JSONLD@@", json.dumps(desc, ensure_ascii=False)[1:-1])
               .replace("@@STRONG@@", strong).replace("@@HIST@@", fmt(hi)).replace("@@LI@@", lis).replace("@@HEADLINE@@", h(desc)))
