@@ -39,6 +39,9 @@ JS_HUB = [("fmt(b.n_cursos)+' cursos · '+b.n_trilhas+' trilhas'", "fmt(b.n_atua
           ("fmt(ids.length)+' cursos encontrados'", "fmt(ids.length)+' resultados'")]
 
 
+PULAR = '''<style>.pular{position:absolute;left:8px;top:-99px;z-index:100;background:#fff;color:#0b3d4f;padding:10px 14px;border:2px solid #0b3d4f;border-radius:6px}.pular:focus{top:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c77700;outline-offset:2px}</style>
+<a class="pular" href="#conteudo" onclick="var m=document.getElementById('conteudo');m.tabIndex=-1;m.focus();m.scrollIntoView();return false">Pular para o conteúdo</a>'''
+
 def data_verificacao(cursos):
     d = max((c.get("verificado_em") or "" for c in cursos), default="")
     return "/".join(reversed(d.split("-"))) if d else ""
@@ -291,6 +294,10 @@ def main():
     for k, v in s.items():
         if k.endswith(".html"):
             v = v.replace("</main>", '<p><a href="https://projetoindustrial.github.io/privacidade.html">Privacidade</a></p>\n</main>', 1)
+        if k.endswith(".html") and "<main" in v and "Pular para" not in v:
+            v = re.sub(r"<main\b(?![^>]*\bid=)", '<main id="conteudo"', v, count=1)
+            if 'id="conteudo"' in v:
+                v = re.sub(r"(<body\b[^>]*>)", lambda m: m[1] + "\n" + PULAR, v, count=1)
         p = os.path.join(a.saida, k); os.makedirs(os.path.dirname(p) or ".", exist_ok=True)
         open(p, "w", encoding="utf-8", newline="\n").write(v)
     print(f"{len(s)} arquivos gerados em {a.saida} ({len(antigas)} redirecionamentos de páginas de trilha antigas)")
