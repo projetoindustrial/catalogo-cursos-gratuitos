@@ -289,6 +289,8 @@ def main():
                               f'<meta http-equiv="refresh" content="0; url={destino}"><link rel="canonical" href="{BASE}trilhas/{destino}">'
                               f'<meta name="robots" content="noindex"></head><body><p>Esta página mudou: <a href="{destino}">{destino}</a>.</p></body></html>\n')
     for k, v in s.items():
+        if k.endswith(".html"):
+            v = v.replace("</main>", '<p><a href="https://projetoindustrial.github.io/privacidade.html">Privacidade</a></p>\n</main>', 1)
         p = os.path.join(a.saida, k); os.makedirs(os.path.dirname(p) or ".", exist_ok=True)
         open(p, "w", encoding="utf-8", newline="\n").write(v)
     print(f"{len(s)} arquivos gerados em {a.saida} ({len(antigas)} redirecionamentos de páginas de trilha antigas)")
