@@ -42,6 +42,23 @@ JS_HUB = [("fmt(b.n_cursos)+' cursos · '+b.n_trilhas+' trilhas'", "fmt(b.n_atua
 PULAR = '''<style>.pular{position:absolute;left:8px;top:-99px;z-index:100;background:#fff;color:#0b3d4f;padding:10px 14px;border:2px solid #0b3d4f;border-radius:6px}.pular:focus{top:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c77700;outline-offset:2px}</style>
 <a class="pular" href="#conteudo" onclick="var m=document.getElementById('conteudo');m.tabIndex=-1;m.focus();m.scrollIntoView();return false">Pular para o conteúdo</a>'''
 
+def jsonld_piloto(pagina, raiz):
+    """Piloto 1.5: ItemList de Course numa página de área, só com campos que o dado tem."""
+    linhas = [json.loads(l) for l in open(os.path.join(raiz, "dados", "cursos.jsonl"), encoding="utf-8")]
+    itens, vistos = [], set()
+    for c in linhas:
+        u = c.get("url")
+        if c.get("bloco") != "Saúde" or c.get("url_status") != "respondeu" or not u or u in vistos or not c.get("fonte"):
+            continue
+        vistos.add(u)
+        itens.append({"@type": "ListItem", "position": len(itens) + 1, "item": {"@type": "Course", "name": c["nome"],
+                      "url": u, "provider": {"@type": "Organization", "name": c["instituicao"] or c["fonte"]}}})
+        if len(itens) == 50:
+            break
+    bloco = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "itemListElement": itens}, ensure_ascii=False).replace("<", "\\u003c")
+    return pagina.replace("</head>", '<script type="application/ld+json">%s</script>\n</head>' % bloco, 1) if itens else pagina
+
+
 def data_verificacao(cursos):
     d = max((c.get("verificado_em") or "" for c in cursos), default="")
     return "/".join(reversed(d.split("-"))) if d else ""
@@ -298,6 +315,8 @@ def main():
             v = re.sub(r"<main\b(?![^>]*\bid=)", '<main id="conteudo"', v, count=1)
             if 'id="conteudo"' in v:
                 v = re.sub(r"(<body\b[^>]*>)", lambda m: m[1] + "\n" + PULAR, v, count=1)
+        if k == "saude.html":
+            v = jsonld_piloto(v, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
         p = os.path.join(a.saida, k); os.makedirs(os.path.dirname(p) or ".", exist_ok=True)
         open(p, "w", encoding="utf-8", newline="\n").write(v)
     print(f"{len(s)} arquivos gerados em {a.saida} ({len(antigas)} redirecionamentos de páginas de trilha antigas)")
