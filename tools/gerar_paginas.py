@@ -42,6 +42,8 @@ JS_HUB = [("fmt(b.n_cursos)+' cursos · '+b.n_trilhas+' trilhas'", "fmt(b.n_atua
 PULAR = '''<style>.pular{position:absolute;left:8px;top:-99px;z-index:100;background:#fff;color:#0b3d4f;padding:10px 14px;border:2px solid #0b3d4f;border-radius:6px}.pular:focus{top:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c77700;outline-offset:2px}</style>
 <a class="pular" href="#conteudo" onclick="var m=document.getElementById('conteudo');m.tabIndex=-1;m.focus();m.scrollIntoView();return false">Pular para o conteúdo</a>'''
 
+CSP = '<meta http-equiv="Content-Security-Policy" content="default-src \'self\' https://projetoindustrial.github.io; script-src \'self\' \'unsafe-inline\' https://projetoindustrial.github.io; style-src \'self\' \'unsafe-inline\' https://projetoindustrial.github.io; font-src \'self\' data: https://projetoindustrial.github.io; img-src \'self\' data: blob: https:; connect-src \'self\' blob: data: https://projetoindustrial.github.io; worker-src \'self\' blob:; object-src \'none\'; base-uri \'self\'; form-action \'self\'">'
+
 def jsonld_piloto(pagina, raiz):
     """Piloto 1.5: ItemList de Course numa página de área, só com campos que o dado tem."""
     linhas = [json.loads(l) for l in open(os.path.join(raiz, "dados", "cursos.jsonl"), encoding="utf-8")]
@@ -317,6 +319,8 @@ def main():
                 v = re.sub(r"(<body\b[^>]*>)", lambda m: m[1] + "\n" + PULAR, v, count=1)
         if k == "saude.html":
             v = jsonld_piloto(v, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+        if k.endswith(".html"):
+            v = re.sub(r"(<meta charset=[^>]*>)", lambda m: m[1] + "\n" + CSP, v, count=1, flags=re.I) if "Content-Security-Policy" not in v else v
         p = os.path.join(a.saida, k); os.makedirs(os.path.dirname(p) or ".", exist_ok=True)
         open(p, "w", encoding="utf-8", newline="\n").write(v)
     print(f"{len(s)} arquivos gerados em {a.saida} ({len(antigas)} redirecionamentos de páginas de trilha antigas)")
