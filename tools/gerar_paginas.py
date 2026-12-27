@@ -39,7 +39,7 @@ JS_HUB = [("fmt(b.n_cursos)+' cursos · '+b.n_trilhas+' trilhas'", "fmt(b.n_atua
           ("fmt(ids.length)+' cursos encontrados'", "fmt(ids.length)+' resultados'")]
 
 
-PULAR = '''<style>.pular{position:absolute;left:8px;top:-99px;z-index:100;background:#fff;color:#0b3d4f;padding:10px 14px;border:2px solid #0b3d4f;border-radius:6px}.pular:focus{top:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c77700;outline-offset:2px}</style>
+PULAR = '''<style>.pular{position:absolute;left:8px;top:-99px;z-index:2147483000;background:#fff;color:#0b3d4f;padding:10px 14px;border:2px solid #0b3d4f;border-radius:6px}.pular:focus{top:8px}main,main[id]{scroll-margin-top:calc(var(--pi-h,56px) + 8px)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c77700;outline-offset:2px}</style>
 <a class="pular" href="#conteudo" onclick="var m=document.getElementById('conteudo');m.tabIndex=-1;m.focus();m.scrollIntoView();return false">Pular para o conteúdo</a>'''
 
 CSP = '<meta http-equiv="Content-Security-Policy" content="default-src \'self\' https://projetoindustrial.github.io; script-src \'self\' \'unsafe-inline\' https://projetoindustrial.github.io; style-src \'self\' \'unsafe-inline\' https://projetoindustrial.github.io; font-src \'self\' data: https://projetoindustrial.github.io; img-src \'self\' data: blob: https:; connect-src \'self\' blob: data: https://projetoindustrial.github.io; worker-src \'self\' blob:; object-src \'none\'; base-uri \'self\'; form-action \'self\'">'
