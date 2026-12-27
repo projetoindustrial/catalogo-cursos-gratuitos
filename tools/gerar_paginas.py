@@ -114,13 +114,8 @@ def descricao(cursos, trilhas, legado):
         blocos = "; ".join(f"{n} ({por[i][0] + por[i][1]} cursos)" for i, n, _, _ in BLOCOS)
         return (f"{fmt(len(cursos))} registros de cursos gratuitos em {len(BLOCOS)} blocos e {nt} trilhas "
                 f"({fmt(a)} ofertas atuais e {fmt(hi)} do censo PNP 2023, histórico). Blocos: {blocos}.")
-    partes = []
-    for i, n, _, _ in BLOCOS:
-        x = f"{n} ({fmt(por[i][0])} ofertas atuais"
-        x += f" e {fmt(por[i][1])} do censo PNP 2023)" if por[i][1] else ")"
-        partes.append(x)
-    return (f"{fmt(a)} ofertas atuais (catálogo de {DATA_CATALOGO}) de cursos gratuitos em {len(BLOCOS)} blocos e {nt} trilhas, mais {fmt(hi)} linhas do "
-            f"censo PNP 2023 (histórico, {fmt(pnp)} cursos distintos). Blocos: " + "; ".join(partes) + ".")
+    return (f"{fmt(a)} registros de cursos gratuitos no catálogo de {DATA_CATALOGO}, em {len(BLOCOS)} áreas e {nt} trilhas, além do histórico do censo PNP 2023. "
+            "Áreas: " + " · ".join(n for _, n, _, _ in BLOCOS) + ".")
 
 
 def meta300(texto, legado):
@@ -276,8 +271,8 @@ def gerar(dados, saida, data, legado):
         strong = f"<strong>{nt} trilhas · {fmt(len(cursos))} cursos em {len(BLOCOS)} blocos.</strong> Uma trilha pode ter cursos em mais de um bloco; por isso, somando as trilhas de cada bloco, o total é {soma_trilhas}."
         lis = "".join(f'<li><a href="{s}.html">{m["nome"]}</a><div class="meta">{fmt(m["n"])} cursos · {m["nt"]} trilhas</div></li>' for s, m in manifest.items())
     else:
-        strong = f"<strong>{fmt(a)} ofertas atuais (catálogo de {DATA_CATALOGO}) · {nt} trilhas · {len(BLOCOS)} blocos.</strong> O censo PNP 2023 (histórico) soma outras {fmt(hi)} linhas, contadas à parte. Uma trilha pode ter cursos em mais de um bloco; por isso, somando as trilhas de cada bloco, o total é {soma_trilhas}."
-        lis = "".join(f'<li><a href="{s}.html">{m["nome"]}</a><div class="meta">{fmt(m["na"])} ofertas atuais' + (f' · {fmt(m["nh"])} do censo PNP 2023 (histórico)' if m["nh"] else "") + f' · {m["nt"]} trilhas</div></li>' for s, m in manifest.items())
+        strong = f"<strong>{fmt(a)} registros no catálogo de {DATA_CATALOGO} · {nt} trilhas · {len(BLOCOS)} áreas.</strong> Há ainda o histórico do censo PNP 2023 (outras {fmt(hi)} ofertas), contado à parte. Uma trilha pode aparecer em mais de uma área — por isso a soma por área passa de {nt}. Cada área tem o seu mini-site. Sem limite de carga horária."
+        lis = "".join(f'<li><a href="{s}.html">{m["nome"]}</a><div class="meta">{fmt(m["na"])} registros atuais' + (' · + histórico do censo PNP 2023' if m["nh"] else "") + f' · {m["nt"]} trilhas</div></li>' for s, m in manifest.items())
     idx = (idx.replace("@@META@@", h(meta300(desc, legado))).replace("@@JSONLD@@", json.dumps(desc, ensure_ascii=False)[1:-1])
               .replace("@@STRONG@@", strong).replace("@@HIST@@", fmt(hi)).replace("@@LI@@", lis).replace("@@HEADLINE@@", h(desc)))
     saidas["index.html"] = idx

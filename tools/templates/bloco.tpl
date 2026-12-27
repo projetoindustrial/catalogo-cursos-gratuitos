@@ -177,7 +177,7 @@ li .ds-badge{margin-left:var(--space-2)}
  <button id="hc" class="ds-chip" type="button" aria-pressed="false">Só com carga horária</button>
 </div>
 <div id="out"></div>
-<p class="note">Sem teto de horas: todos os cursos gratuitos e abertos do bloco aparecem, curtos ou longos. Cursos restritos (exclusivos de servidor/colaborador) e pagos não entram. "Censo PNP 2023" indica oferta histórica dos Institutos Federais (2022–23), sem garantia de vaga aberta hoje. Trilhas A–K3 têm sequência curada; as demais (T…, D, K4) foram montadas por regras de palavra e estão em revisão. Fonte: catalogo_blocos v12 (2026-09-21).</p>
+<p class="note">Sem limite de horas: entram todos os cursos gratuitos e abertos desta área, curtos ou longos. Cursos restritos (só para servidores/colaboradores) e pagos não entram. “Censo PNP 2023” marca oferta histórica dos Institutos Federais (2022–23), sem garantia de vaga aberta hoje. Algumas trilhas têm sequência curada; outras ainda estão em revisão.</p>
 </main>
 <script id="data" type="application/json">@@DATA@@</script>
 <script>

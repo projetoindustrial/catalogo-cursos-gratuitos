@@ -25,7 +25,7 @@ if n != len(rows): err('soma dos blocos != linhas')
 txt = ''.join(open(R + f, encoding='utf-8').read() for f in ['index.html', 'llms.txt'])
 for ruim in (f'{len(rows):,}'.replace(',', '.') + ' registros de cursos', f'{len(rows):,}'.replace(',', '.') + ' cursos'):
     if ruim in txt: err('total técnico apresentado como cursos: ' + ruim)
-if f'{atual:,}'.replace(',', '.') + ' ofertas atuais' not in txt: err('destaque da oferta atual ausente')
+if f'{atual:,}'.replace(',', '.') + ' registros no catálogo' not in txt: err('destaque da oferta atual ausente')
 for velho in ('13.411', '13411', '4.824'):
     for f in glob.glob(R + '*.html') + glob.glob(R + 'trilhas/*.html') + [R + 'llms.txt']:
         t = re.sub(r'<script id="data".*?</script>', '', open(f, encoding='utf-8').read(), flags=re.S)
