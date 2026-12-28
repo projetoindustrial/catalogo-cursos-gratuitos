@@ -26,7 +26,7 @@ TIPO = {"sequencial": "soma de cursos", "alternativas": "alternativas de formaç
 POR_PAGINA = 400
 DATA_CATALOGO = "30/09/2026"   # data do banco de origem (v19c); atualizar junto com os dados
 MARCAS = {"quebrado": 1, "redireciona_inicio": 2}   # url_status que aparece marcado nas páginas
-NAV = '<header><nav class="mig" aria-label="Navegação"><a href="../">Catálogo</a><a href="../hub.html">Busca interativa</a><a href="../trilhas/">Trilhas</a><a href="../dados/cursos.csv">CSV</a><a href="https://projetoindustrial.github.io/">Projeto Industrial</a></nav></header>'
+NAV = '<header><nav class="mig" aria-label="Navegação"><a href="../">Catálogo</a><a href="../hub.html">Busca interativa</a><a href="../trilhas/">Trilhas</a><a href="../dados/cursos.csv">Baixar CSV</a><a href="https://projetoindustrial.github.io/">Projeto Industrial</a></nav></header>'
 AVISO = '<p class="aviso mut">Registros de ofertas atuais e do censo de oferta PNP 2023 (histórico, marcado como &quot;censo PNP 2023&quot;). Confirme vagas, datas e gratuidade na página do curso. Os números deste catálogo e do Portal Rede Federal são recortes diferentes.</p>'
 # trechos de JavaScript dos modelos trocados na redação nova (oferta atual em destaque)
 # o marcador de link (índice 10 no bloco, 9 no hub) só existe em linhas marcadas
