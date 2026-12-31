@@ -282,6 +282,20 @@ def gerar(dados, saida, data, legado):
     llms = (f"# Catálogo de cursos gratuitos\n\n> {desc}\n\n## Páginas\n- [Trilhas]({BASE}trilhas/)\n- [Busca interativa]({BASE}hub.html)\n\n## Dados\n- [CSV]({BASE}dados/cursos.csv)\n- [JSONL]({BASE}dados/cursos.jsonl)\n\n"
             "## Aviso\nOfertas atuais e censo PNP 2023 (histórico) são recortes diferentes; o Portal Rede Federal usa outro recorte. Confirme na página do curso.\n\n" + rel)
     saidas["llms.txt"] = llms
+    # contagens.json: fonte única das contagens publicadas, sempre derivada dos dados
+    if not legado:
+        atuais = [c for c in cursos if c["situacao"] == "atual"]
+        por_papel = collections.Counter(c["papel"] for c in atuais)
+        saidas["dados/contagens.json"] = json.dumps({
+            "catalogo_de": DATA_CATALOGO,
+            "ofertas_atuais": a,
+            "cursos_com_pagina_propria": por_papel["modulo"],
+            "programas_e_portais_de_referencia": por_papel["referencia"],
+            "alternativas_de_idioma": por_papel["alternativa_idioma"],
+            "historico_censo_pnp_2023": {"ofertas": hi, "cursos_distintos": pnp},
+            "trilhas": nt,
+            "areas": len(BLOCOS),
+        }, ensure_ascii=False, indent=2) + "\n"
     urls = ["", "hub.html", "trilhas/"] + [k for k in sorted(saidas) if k.startswith("trilhas/") and k != "trilhas/index.html"] + sorted(f"{b[2]}.html" for b in BLOCOS)
     saidas["sitemap.xml"] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                              + "".join(f"  <url><loc>{BASE}{u}</loc><lastmod>{data}</lastmod></url>\n" for u in urls) + "</urlset>\n")
