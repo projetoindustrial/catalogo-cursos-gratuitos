@@ -35,7 +35,7 @@ JS_MARCA_HUB = "if(c.q==='historico_pnp_2023')li.appendChild(el('span','ds-badge
 JS_BLOCO = [("document.getElementById('tot').textContent='· '+C.length.toLocaleString('pt-BR')+' cursos em '+D.trilhas.length+' trilhas';",
              "var A=C.filter(function(r){return r[9]==='atual';}).length,H=C.length-A;document.getElementById('tot').textContent='· '+A.toLocaleString('pt-BR')+' ofertas atuais'+(H?' e '+H.toLocaleString('pt-BR')+' do censo PNP 2023 (histórico)':'')+' em '+D.trilhas.length+' trilhas';")]
 JS_HUB = [("fmt(b.n_cursos)+' cursos · '+b.n_trilhas+' trilhas'", "fmt(b.n_atuais)+' ofertas atuais · '+b.n_trilhas+' trilhas'"),
-          ("d.appendChild(el('p',null,b.desc));", "d.appendChild(el('p',null,b.desc));if(b.n_hist)d.appendChild(el('p','sub','Inclui também '+fmt(b.n_hist)+' linhas do censo PNP 2023 (histórico), contadas à parte.'));"),
+          ("d.appendChild(el('p',null,b.desc));", "d.appendChild(el('p',null,b.desc));if(b.n_hist)d.appendChild(el('p','sub','Inclui também '+fmt(b.n_hist)+' ofertas do censo PNP 2023 (histórico), contadas à parte.'));"),
           ("fmt(ids.length)+' cursos encontrados'", "fmt(ids.length)+' resultados'")]
 
 
