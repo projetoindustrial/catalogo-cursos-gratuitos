@@ -179,19 +179,19 @@ li .ds-badge{margin-left:var(--space-2)}
 </head><body>
 <header><a href="https://projetoindustrial.github.io/" style="display:block;font-size:.85rem;color:var(--ac);text-decoration:none;margin-bottom:6px">← Projeto Industrial</a><h1>Catálogo de cursos gratuitos</h1><p class="sub">@@SUB@@</p></header>
 <main>
-<h2 class="sec">Blocos</h2>
+<h2 class="sec">Áreas</h2>
 <div class="blocks" id="blocks"></div>
-<h2 class="sec">Buscar em todos os blocos</h2>
+<h2 class="sec">Busca em todas as áreas</h2>
 <div class="bar">
  <input id="q" type="search" aria-label="Buscar curso" placeholder="Nome do curso ou instituição">
- <select id="bl" class="wide" aria-label="Bloco"></select>
+ <select id="bl" class="wide" aria-label="Área"></select>
  <select id="tr" class="wide" aria-label="Trilha"></select>
  <select id="nv" aria-label="Nível"><option value="">Todos os níveis</option></select>
  <button id="hc" class="ds-chip" type="button" aria-pressed="false">Só com carga horária</button>
 </div>
 <p class="sub" id="cnt"></p>
 <div id="out"><div id="estatico"><h2>Catálogo de cursos gratuitos</h2><p>@@JSONLD@@ Sem JavaScript, leia <a href="trilhas/">as trilhas</a> ou baixe <a href="dados/cursos.csv">o CSV</a>.</p></div></div>
-<p class="note">Cada bloco tem o seu mini-site, com as trilhas organizadas em módulos. Aqui a busca cobre todos ao mesmo tempo. Cursos restritos (exclusivos de servidor/colaborador) e pagos não entram. "Censo PNP 2023" indica oferta histórica dos Institutos Federais (2022–23), sem garantia de vaga aberta hoje. Trilhas A–K3 têm sequência curada; as demais (T…, D, K4) foram montadas por regras de palavra e estão em revisão. Fonte: catalogo_blocos v12 (2026-09-21).</p>
+<p class="note">Cada área tem o seu mini-site, com as trilhas organizadas em módulos. Aqui a busca cobre todas ao mesmo tempo.</p><p class="note">Sem limite de horas: entram todos os cursos gratuitos e abertos, curtos ou longos. Cursos restritos (só para servidores/colaboradores) e pagos não entram. “Censo PNP 2023” marca oferta histórica dos Institutos Federais (2022–23), sem garantia de vaga aberta hoje. Algumas trilhas têm sequência curada; outras ainda estão em revisão.</p>
 </main>
 <script id="data" type="application/json">@@DATA@@</script>
 <script>
@@ -223,7 +223,7 @@ function selects(){
   if(ok(c,'tr')){ct[c.t]=(ct[c.t]||0)+1;tt++;}}
  bls.innerHTML='';trs.innerHTML='';
  function mk(s,v,l){var o=el('option',null,l);o.value=v;s.appendChild(o);}
- mk(bls,'','Todos os blocos ('+fmt(tb)+')');
+ mk(bls,'','Todas as áreas ('+fmt(tb)+')');
  D.blocos.forEach(function(b){if(cb[b.id]||String(b.id)===F.bl)mk(bls,String(b.id),b.nome+' ('+fmt(cb[b.id]||0)+')');});
  mk(trs,'','Todas as trilhas ('+fmt(tt)+')');
  D.trilhas.forEach(function(t){if(ct[t.cod]||t.cod===F.tr)mk(trs,t.cod,t.cod+' · '+t.nome+' ('+fmt(ct[t.cod]||0)+')');});
@@ -236,9 +236,13 @@ function item(c){var li=el('li'),a=el('a',null,c.n);if(c.u){a.href=c.u;a.target=
  li.appendChild(el('div','meta',m.join(' · ')));return li;}
 function vazio(out,reset){var d=el('div','ds-empty'),t=el('h3','ds-empty__title','Nenhum curso encontrado'),p=el('p','ds-empty__text','Nenhum curso bate com os filtros atuais. Remova um filtro ou busque por outro termo.'),b=el('button','ds-empty__action','Limpar filtros');b.type='button';b.onclick=reset;d.appendChild(t);d.appendChild(p);d.appendChild(b);out.appendChild(d);}
 function limpar(){F={q:'',bl:'',tr:'',nv:'',hc:false};TK=[];qi.value='';bls.value='';trs.value='';nvs.value='';hcs.setAttribute('aria-pressed','false');LIM=60;render();}
-function render(){selects();var out=document.getElementById('out'),cnt=document.getElementById('cnt');out.innerHTML='';
+function tokens(v){var t=norm(v).split(/\s+/).filter(Boolean),l=t.filter(function(x){return x.length>2;});return l.length?l:t;}
+/* Filtros no endereço, para compartilhar: ?q=&area=&trilha=&nivel=&ch=1 */
+function gravaURL(){var p=new URLSearchParams();if(F.q)p.set('q',F.q);if(F.bl)p.set('area',F.bl);if(F.tr)p.set('trilha',F.tr);if(F.nv)p.set('nivel',F.nv);if(F.hc)p.set('ch','1');var s=p.toString();try{history.replaceState(null,'',location.pathname+(s?'?'+s:'')+location.hash);}catch(e){}}
+function leURL(){var p=new URLSearchParams(location.search),v;F.q=p.get('q')||'';qi.value=F.q;TK=tokens(F.q);v=p.get('area');if(v&&B[v])F.bl=v;v=p.get('trilha');if(v&&TR[v])F.tr=v;v=p.get('nivel');if(v&&lv[v]){F.nv=v;nvs.value=v;}F.hc=p.get('ch')==='1';hcs.setAttribute('aria-pressed',F.hc?'true':'false');}
+function render(){gravaURL();selects();var out=document.getElementById('out'),cnt=document.getElementById('cnt');out.innerHTML='';
  var any=F.q||F.bl||F.tr||F.nv||F.hc;
- if(!any){cnt.textContent='';out.appendChild(el('p','sub','Digite parte do nome do curso ou da instituição, ou escolha um bloco ou uma trilha.'));return;}
+ if(!any){cnt.textContent='';out.appendChild(el('p','sub','Digite parte do nome do curso ou da instituição, ou escolha uma área ou uma trilha.'));return;}
  var a=[],b=[];
  for(var i=0;i<C.length;i++){var c=C[i];if(!ok(c))continue;var all=true;for(var k=0;k<TK.length;k++)if(c.nm.indexOf(TK[k])<0){all=false;break;}(all?a:b).push(c);}
  var ids=a.concat(b);
@@ -248,11 +252,11 @@ function render(){selects();var out=document.getElementById('out'),cnt=document.
  for(var j=0;j<n;j++)ul.appendChild(item(ids[j]));box.appendChild(ul);
  if(ids.length>n){var mb=el('button','more','Mostrar mais ('+fmt(ids.length-n)+')');mb.onclick=function(){LIM+=200;render();};box.appendChild(mb);}
  out.appendChild(box);}
-qi.oninput=function(e){F.q=e.target.value;var t=norm(F.q).split(/\s+/).filter(Boolean),l=t.filter(function(x){return x.length>2;});TK=l.length?l:t;LIM=60;render();};
+qi.oninput=function(e){F.q=e.target.value;TK=tokens(F.q);LIM=60;render();};
 bls.onchange=function(e){F.bl=e.target.value;LIM=60;render();};
 trs.onchange=function(e){F.tr=e.target.value;LIM=60;render();};
 nvs.onchange=function(e){F.nv=e.target.value;LIM=60;render();};
 hcs.onclick=function(){F.hc=!F.hc;this.setAttribute('aria-pressed',F.hc?'true':'false');LIM=60;render();};
-render();
+leURL();render();
 })();
 </script></body></html>
